@@ -40,3 +40,9 @@
 [submodule "vendor/start/cmp_luasnip"]
 	path = vendor/start/cmp_luasnip
 	url = https://github.com/saadparwaiz1/cmp_luasnip
+[submodule "vendor/start/gitsigns.nvim"]
+	path = vendor/start/gitsigns.nvim
+	url = https://github.com/lewis6991/gitsigns.nvim
+[submodule "vendor/start/diffview.nvim"]
+	path = vendor/start/diffview.nvim
+	url = https://github.com/sindrets/diffview.nvim
